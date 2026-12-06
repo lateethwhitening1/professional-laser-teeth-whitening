@@ -1,0 +1,6 @@
+{
+  "name": "LA Teeth Whitening — Mobile Laser Teeth Whitening UK",
+  "description": "Professional at-home laser teeth whitening across the UK by LA Teeth Whitening. Safe, painless 60-minute treatments delivered directly to your door.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
